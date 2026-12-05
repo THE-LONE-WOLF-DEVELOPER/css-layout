@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout design using CSS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav {
+            height: 40px;
+            width: 100%;
+            background-color: rgb(255, 185, 196);
+            position: sticky;
+        }
+        body{
+            background-color: black;
+        }
+        .container {
+            height: 80vh;
+            background-color: green;
+            padding: 100px;
+            text-align: center;
+        }
+
+        .box {
+            height: 400px;
+            width: 400px;
+            display: inline-block;
+            margin: 30px;
+        }
+
+        .box1 {
+            background-color: rgb(253, 222, 227);
+        }
+
+        .box2 {
+            background-color: rgb(70, 70, 255);
+        }
+
+        .box3 {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            position: fixed;
+            right: 10px;
+            bottom: 10px;
+            background-color: peru;
+        }
+        .text-box{
+            border: 1px solid gray;
+            border-radius: 15px;
+            font-size: 1.5em;
+            background-color: azure;
+            margin: 40px 0;
+            padding: 20px;
+        }
+        footer{
+            padding-top: 20px;
+            height: 40px;
+            background-color: rgb(218, 162, 171);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav></nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="box box1"></div>
+            <div class="box box2"></div>
+            <div class="box3"></div>
+        </div>
+        <div class="text-box">Hi this is the area for text a box with random text only to increase the height of the
+            webpage so now for more text i will use lorem Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi
+            odit accusantium, saepe iusto neque vitae amet aspernatur quaerat quibusdam distinctio quas autem a
+            voluptatum fugit explicabo expedita iure eligendi! Neque?
+        </div>
+    </main>
+    <footer>Copyright &copy; 2026 | All rights reserved</footer>
+</body>
+
+</html>
